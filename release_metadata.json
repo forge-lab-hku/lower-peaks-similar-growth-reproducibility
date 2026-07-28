@@ -1,0 +1,15 @@
+{
+  "release": "0.1.0",
+  "release_date": "2026-07-28",
+  "scope": "partial-derived-data-audit",
+  "main_matrix_rows": 60,
+  "cities": 5,
+  "horizons": 3,
+  "thermal_sensation_strategies": 4,
+  "validated_python": "3.9.6",
+  "validated_packages": {
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4"
+  }
+}

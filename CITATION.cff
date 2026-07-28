@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this audit packet, please cite the manuscript and this software release."
+title: "Lower Peaks, Similar Growth: reproducibility audit"
+type: software
+version: 0.1.0
+date-released: 2026-07-28
+authors:
+  - family-names: Guo
+    given-names: Hongshan
+  - family-names: He
+    given-names: Kanxuan
+repository-code: "https://github.com/forge-lab-hku/lower-peaks-similar-growth-reproducibility"
+url: "https://github.com/forge-lab-hku/lower-peaks-similar-growth-reproducibility"
+license: MIT
+keywords:
+  - building energy
+  - thermal sensation prediction
+  - climate resilience
+  - demand response
+  - reproducibility
+

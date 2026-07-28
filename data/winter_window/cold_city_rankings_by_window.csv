@@ -1,0 +1,73 @@
+city,scenario_period,window,rank_lowest_cp95,controller,controller_label,cp95_hvac_kw,delta_cp95_vs_reference_kw,pct_delta_vs_reference
+Brussels,Historical,summer_afternoon,1,lightgbm,LightGBM,3.8163071400000006,0.8450674100000009,18.1291462622329
+Brussels,Historical,summer_afternoon,2,reference,Fixed setpoint,4.6613745500000014,0.0,0.0
+Brussels,Historical,summer_afternoon,3,pv,PINN-VAE,4.817610575000002,-0.1562360250000001,-3.351715750882968
+Brussels,Historical,summer_afternoon,4,pmv,PMV,5.168878305,-0.5075037549999983,-10.887427078778687
+Brussels,Historical,winter_morning,1,pv,PINN-VAE,2.2864247399999984,13.83680266,85.81906287571186
+Brussels,Historical,winter_morning,2,lightgbm,LightGBM,2.5265804149999984,13.596646985,84.32956161742159
+Brussels,Historical,winter_morning,3,pmv,PMV,5.761714429999996,10.361512970000001,64.26450928801019
+Brussels,Historical,winter_morning,4,reference,Fixed setpoint,16.123227399999998,0.0,0.0
+Brussels,Historical,winter_morning_evening,1,lightgbm,LightGBM,1.891702155,10.450734944999997,84.67318780178348
+Brussels,Historical,winter_morning_evening,2,pv,PINN-VAE,3.5874518549999994,8.754985244999999,70.93400739307798
+Brussels,Historical,winter_morning_evening,3,pmv,PMV,4.255200624999999,8.087236475,65.52382166889878
+Brussels,Historical,winter_morning_evening,4,reference,Fixed setpoint,12.342437099999998,0.0,0.0
+Brussels,Longterm,summer_afternoon,1,lightgbm,LightGBM,4.21548604,1.1299886100000016,21.139163198538437
+Brussels,Longterm,summer_afternoon,2,reference,Fixed setpoint,5.345474650000002,0.0,0.0
+Brussels,Longterm,summer_afternoon,3,pv,PINN-VAE,5.398608825,-0.05313417499999851,-0.9940029366708996
+Brussels,Longterm,summer_afternoon,4,pmv,PMV,6.088354945000001,-0.7428802949999991,-13.897368215935677
+Brussels,Longterm,winter_morning,1,pv,PINN-VAE,2.2720579649999966,12.205260384999995,84.30608549130925
+Brussels,Longterm,winter_morning,2,lightgbm,LightGBM,2.3892004199999994,12.088117929999992,83.49694078530779
+Brussels,Longterm,winter_morning,3,pmv,PMV,4.8556837749999975,9.621634574999995,66.46006078190578
+Brussels,Longterm,winter_morning,4,reference,Fixed setpoint,14.477318349999992,0.0,0.0
+Brussels,Longterm,winter_morning_evening,1,lightgbm,LightGBM,1.99151601,8.86582484,81.65742388017597
+Brussels,Longterm,winter_morning_evening,2,pv,PINN-VAE,3.17823032,7.67911053,70.72735982125863
+Brussels,Longterm,winter_morning_evening,3,pmv,PMV,3.58194038,7.27540047,67.00904549754463
+Brussels,Longterm,winter_morning_evening,4,reference,Fixed setpoint,10.85734085,0.0,0.0
+Brussels,Midterm,summer_afternoon,1,lightgbm,LightGBM,4.05537192,0.8945760400000005,18.072433230186938
+Brussels,Midterm,summer_afternoon,2,pv,PINN-VAE,4.7350206450000005,0.21492731499999973,4.3420116077341495
+Brussels,Midterm,summer_afternoon,3,reference,Fixed setpoint,4.94994796,0.0,0.0
+Brussels,Midterm,summer_afternoon,4,pmv,PMV,5.322807695000002,-0.37285973500000136,-7.532599090193291
+Brussels,Midterm,winter_morning,1,pv,PINN-VAE,3.1251336749999985,13.915995974999996,81.66122939508297
+Brussels,Midterm,winter_morning,2,lightgbm,LightGBM,3.2562455449999996,13.784884104999996,80.89184454388563
+Brussels,Midterm,winter_morning,3,pmv,PMV,6.456844029999994,10.584285620000001,62.11023469327342
+Brussels,Midterm,winter_morning,4,reference,Fixed setpoint,17.041129649999995,0.0,0.0
+Brussels,Midterm,winter_morning_evening,1,lightgbm,LightGBM,2.825782735,10.344888414999996,78.54488429012214
+Brussels,Midterm,winter_morning_evening,2,pv,PINN-VAE,3.825884209999999,9.344786939999999,70.95148632573672
+Brussels,Midterm,winter_morning_evening,3,pmv,PMV,5.059897825,8.110773324999997,61.582080614016384
+Brussels,Midterm,winter_morning_evening,4,reference,Fixed setpoint,13.170671149999997,0.0,0.0
+Stockholm,Historical,summer_afternoon,1,lightgbm,LightGBM,2.943195925,0.7504315350000001,20.316925383698553
+Stockholm,Historical,summer_afternoon,2,pv,PINN-VAE,3.5645510600000003,0.12907639999999976,3.494570077730572
+Stockholm,Historical,summer_afternoon,3,reference,Fixed setpoint,3.69362746,0.0,0.0
+Stockholm,Historical,summer_afternoon,4,pmv,PMV,4.028658250000002,-0.335030790000002,-9.070508426423762
+Stockholm,Historical,winter_morning,1,lightgbm,LightGBM,4.37716002,17.85039427999996,80.30750499617491
+Stockholm,Historical,winter_morning,2,pv,PINN-VAE,8.899060449999995,13.328493849999964,59.96383439270234
+Stockholm,Historical,winter_morning,3,pmv,PMV,9.91676485,12.310789449999959,55.38526319110142
+Stockholm,Historical,winter_morning,4,reference,Fixed setpoint,22.22755429999996,0.0,0.0
+Stockholm,Historical,winter_morning_evening,1,lightgbm,LightGBM,4.010323239999999,12.85077896,76.21553328820937
+Stockholm,Historical,winter_morning_evening,2,pv,PINN-VAE,7.389564279999998,9.47153792,56.17389544083305
+Stockholm,Historical,winter_morning_evening,3,pmv,PMV,7.987538859999999,8.873563339999999,52.62742159287784
+Stockholm,Historical,winter_morning_evening,4,reference,Fixed setpoint,16.861102199999998,0.0,0.0
+Stockholm,Longterm,summer_afternoon,1,lightgbm,LightGBM,3.847022855,0.7518164449999998,16.347960777842353
+Stockholm,Longterm,summer_afternoon,2,reference,Fixed setpoint,4.5988393,0.0,0.0
+Stockholm,Longterm,summer_afternoon,3,pv,PINN-VAE,4.682952500000001,-0.08411320000000089,-1.8290093328549422
+Stockholm,Longterm,summer_afternoon,4,pmv,PMV,5.056062100000002,-0.45722280000000204,-9.942134746913249
+Stockholm,Longterm,winter_morning,1,lightgbm,LightGBM,2.4311845649999997,13.848349984999999,85.06600690865577
+Stockholm,Longterm,winter_morning,2,pv,PINN-VAE,3.244343729999999,13.035190819999999,80.07102893491509
+Stockholm,Longterm,winter_morning,3,pmv,PMV,6.246585174999986,10.032949375000012,61.62921516082297
+Stockholm,Longterm,winter_morning,4,reference,Fixed setpoint,16.279534549999997,0.0,0.0
+Stockholm,Longterm,winter_morning_evening,1,lightgbm,LightGBM,2.2432594249999998,10.373275175,82.21968633922661
+Stockholm,Longterm,winter_morning_evening,2,pmv,PMV,4.689977029999999,7.926557570000001,62.82674142549414
+Stockholm,Longterm,winter_morning_evening,3,pv,PINN-VAE,4.932182829999996,7.684351770000004,60.90699240027451
+Stockholm,Longterm,winter_morning_evening,4,reference,Fixed setpoint,12.6165346,0.0,0.0
+Stockholm,Midterm,summer_afternoon,1,lightgbm,LightGBM,3.4456876500000004,0.7691603400000022,18.24882752177266
+Stockholm,Midterm,summer_afternoon,2,reference,Fixed setpoint,4.214847990000003,0.0,0.0
+Stockholm,Midterm,summer_afternoon,3,pv,PINN-VAE,4.271045965,-0.056197974999997236,-1.3333333760394335
+Stockholm,Midterm,summer_afternoon,4,pmv,PMV,4.870152,-0.6553040099999974,-15.547512307792552
+Stockholm,Midterm,winter_morning,1,lightgbm,LightGBM,3.671195639999999,15.870959659999981,81.21396752997863
+Stockholm,Midterm,winter_morning,2,pv,PINN-VAE,5.56490057499999,13.977254724999991,71.52360888770546
+Stockholm,Midterm,winter_morning,3,pmv,PMV,7.493514964999997,12.048640334999984,61.65461357785851
+Stockholm,Midterm,winter_morning,4,reference,Fixed setpoint,19.54215529999998,0.0,0.0
+Stockholm,Midterm,winter_morning_evening,1,lightgbm,LightGBM,3.0349645599999975,11.617057365,79.28637715985401
+Stockholm,Midterm,winter_morning_evening,2,pv,PINN-VAE,5.70821747,8.943804454999999,61.04143510555114
+Stockholm,Midterm,winter_morning_evening,3,pmv,PMV,5.996259559999999,8.655762365,59.07554881713024
+Stockholm,Midterm,winter_morning_evening,4,reference,Fixed setpoint,14.652021924999998,0.0,0.0
